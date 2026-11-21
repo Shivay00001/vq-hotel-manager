@@ -1,5 +1,7 @@
 # VQ Hotel Manager
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Offline-first, single-page **front-desk PMS for small hotels** (modeled on Cloudbeds' core workflows). No backend, no paid APIs — runs entirely in the browser with `localStorage` persistence.
 
 ## Features
